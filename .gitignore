@@ -27,3 +27,5 @@ venv/
 Note.txt
 tests/
 tutorials/
+datasets/
+notebooks/.env
